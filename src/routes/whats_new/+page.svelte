@@ -316,10 +316,11 @@
   }
 
   .whats-new-page > h1 {
-    margin: 0;
-    margin-bottom: 0.5rem;
+    width: min(900px, 100%);
+    margin: 0 auto 1.5rem;
     font-size: clamp(2.5rem, 5vw, 3.5rem);
     line-height: 1;
+    color: #f5f7fb;
   }
 
   .whats-new h2 {
