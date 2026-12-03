@@ -5,10 +5,96 @@
     content="The latest development updates, compiler changes, testing improvements, and project news from NXD."/>
 </svelte:head>
 <main class="whats-new-page">
-  <article class="whats-new">
+
+  <h1>What's New in NXD</h1>
+
+  <!-- November 2026 -->
+  <article class="whats-new" id="2026-11">
 
     <header>
-      <h1>What's New in NXD</h1>
+      <time datetime="2026-12-03">December 3, 2026</time>
+
+      <h2>November focused on the NXD developer experience</h2>
+
+      <p>
+        November's development centered on making NXD easier to write,
+        navigate, and understand through improved editor tooling.
+      </p>
+
+      <p>
+        A major focus was the continued development of
+        <code>nxdlang_lsp</code>, NXD's editor-neutral Language Server
+        Protocol implementation.
+      </p>
+    </header>
+
+    <section>
+      <h3>Intelligent, context-aware code completion</h3>
+
+      <p>
+        Significant progress was made in providing more relevant code
+        suggestions based on the surrounding program context.
+      </p>
+
+      <p>
+        Improvements included function signatures, struct members,
+        initializer fields, in-scope variables, and type-aware
+        completion. Additional work refined expression handling
+        and numeric type compatibility.
+      </p>
+
+      <p>
+        Rather than simply matching identifiers, the language server
+        is increasingly able to recognize what kind of code is
+        appropriate at a particular location.
+      </p>
+    </section>
+
+    <section>
+      <h3>Real-world editor integration</h3>
+
+      <p>
+        Development and testing continued in Sublime Text, providing
+        practical validation of language server behavior beyond
+        automated tests.
+      </p>
+
+      <p>
+        While Sublime Text currently serves as a primary testing
+        environment, <code>nxdlang_lsp</code> is designed to remain
+        editor-neutral, allowing future integration with other
+        LSP-compatible editors such as, but not limited to,
+        Neovim and Kate.
+      </p>
+
+      <p>
+        The existing VS Code extension continues as a separate
+        component of the NXD tooling ecosystem.
+      </p>
+    </section>
+
+    <section>
+      <h3>What's next?</h3>
+
+      <p>
+        Development will continue refining completion accuracy,
+        language analysis, and editor compatibility.
+      </p>
+
+      <p>
+        The immediate priority remains strengthening the language
+        server's existing capabilities before expanding integration
+        testing to additional editors.
+      </p>
+    </section>
+
+  </article>
+
+
+  <!-- October 2026 -->
+  <article class="whats-new" id="2026-10">
+
+    <header>
       <time datetime="2026-11-02">November 2, 2026</time>
 
       <h2>October brought tremendous changes to NXD</h2>
@@ -22,7 +108,7 @@
     </header>
 
     <section>
-      <h2>The compiler front end was rewritten in Rust</h2>
+      <h3>The compiler front end was rewritten in Rust</h3>
 
       <p>
         One of the largest changes was rewriting NXD's entire compiler
@@ -46,7 +132,7 @@
     </section>
 
     <section>
-      <h2>Exploring asynchronous NXD</h2>
+      <h3>Exploring asynchronous NXD</h3>
 
       <p>
         October also included significant exploration into how asynchronous
@@ -67,7 +153,7 @@
     </section>
 
     <section>
-      <h2>Better diagnostics for literals</h2>
+      <h3>Better diagnostics for literals</h3>
 
       <p>
         NXD's diagnostic system also became considerably more precise.
@@ -82,44 +168,45 @@
 
       <p>
         For someone writing NXD, the goal is simple: when the compiler
-        rejects something, the error should help explain the problem instead
-        of merely announcing that compilation failed.
+        rejects something, the error should help explain the problem
+        instead of merely announcing that compilation failed.
       </p>
     </section>
 
     <section>
-    <h2>A much larger test corpus</h2>
+      <h3>A much larger test corpus</h3>
 
-    <p>
+      <p>
         Testing expanded substantially alongside the compiler changes.
-    </p>
+      </p>
 
-    <p>
+      <p>
         The primary Nim test corpus grew from
         <strong>110 to 156 tests</strong>.
-    </p>
+      </p>
 
-    <p>
+      <p>
         <strong>Current overall pass rate:</strong>
         127 of 156 tests correctly passing or failing as expected
         (<strong>81.40%</strong>).
-    </p>
+      </p>
 
-    <p>
+      <p>
         An additional <strong>312 tests</strong> were introduced in preparation
         for the future <code>.d</code> and <code>.ex</code> backends.
-    </p>
+      </p>
 
-    <p>
+      <p>
         Those future-backend tests are particularly useful because NXD is
         being designed around its own language semantics. As additional
         backends mature, the same NXD behavior can be tested across them
         rather than developing a different interpretation of the language
         for each target.
-    </p>
+      </p>
     </section>
+
     <section>
-      <h2>Continuing the pace into November</h2>
+      <h3>Continuing the pace into November</h3>
 
       <p>
         November has already started with another structural change:
@@ -130,8 +217,8 @@
 
       <p>
         Previously, the compiler and editor tooling lived much closer
-        together. Separating the extension gives the editor integration its
-        own development and release lifecycle while allowing the
+        together. Separating the extension gives the editor integration
+        its own development and release lifecycle while allowing the
         <code>nxd_language</code> repository to remain focused on the
         language and compiler itself.
       </p>
@@ -151,7 +238,7 @@
     </section>
 
     <section>
-      <h2>What's next?</h2>
+      <h3>What's next?</h3>
 
       <p>
         With the extension migration complete, attention can return to
@@ -210,7 +297,7 @@
 
   .whats-new {
     width: min(900px, 100%);
-    margin: 0 auto;
+    margin: 0 auto 2.5rem;
   }
 
   .whats-new header,
@@ -228,7 +315,7 @@
     color: #f5f7fb;
   }
 
-  .whats-new h1 {
+  .whats-new-page > h1 {
     margin: 0;
     margin-bottom: 0.5rem;
     font-size: clamp(2.5rem, 5vw, 3.5rem);
