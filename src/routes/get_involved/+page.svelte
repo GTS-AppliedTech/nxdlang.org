@@ -90,31 +90,76 @@
       <h2>Editor and IDE Development</h2>
 
       <p>
-        Editor tooling and Language Server Protocol development take place in
-        the
-        <a href="https://github.com/GTS-AppliedTech/nxd-extension">
-          NXD extension repository
-        </a>.
+        NXD editor support is developed across two complementary repositories.
+        Together, they provide language-aware editing capabilities for multiple
+        development environments.
+      </p>
+
+      <h3>NXD Language Server</h3>
+
+      <p>
+        The
+        <a href="https://github.com/GTS-AppliedTech/nxdlang_lsp">
+          NXD Language Server repository
+        </a>
+        provides editor-neutral Language Server Protocol support and the
+        Tree-sitter grammar used by compatible editors.
       </p>
 
       <p>
-        Although VS Code is currently an important development environment,
-        NXD's editor tooling is not intended to be limited to a single editor.
-        LSP-based tooling creates opportunities to support additional editors
-        and IDE environments.
+        The language server integrates with the NXD compiler rather than
+        maintaining a separate implementation of the language's semantics.
+        It provides diagnostics, hover information, and code completion.
       </p>
+
+      <h3>NXD Editor Extension</h3>
+
+      <p>
+        The
+        <a href="https://github.com/GTS-AppliedTech/nxd-extension">
+          NXD extension repository
+        </a>
+        provides editor-specific integration work, including the VS Code
+        development experience.
+      </p>
+
+      <h3>Editor Integration</h3>
+
+      <p>
+        NXD tooling supports multiple editors through LSP, Tree-sitter,
+        and editor-specific configuration.
+      </p>
+
+      <ul>
+        <li>VS Code</li>
+        <li>Sublime Text</li>
+        <li>Neovim</li>
+        <li>Zed</li>
+        <li>Helix</li>
+        <li>Lapce (custom integration)</li>
+      </ul>
+
+      <h3>Areas of Interest</h3>
+
+      <ul>
+        <li>Language Server Protocol development and compatibility</li>
+        <li>Tree-sitter grammar and highlighting queries</li>
+        <li>Diagnostics, hover information, and code completion</li>
+        <li>Editor extensions and language configuration</li>
+        <li>Cross-platform editor integration testing</li>
+        <li>Installation scripts and developer documentation</li>
+      </ul>
 
       <h3>Current Goals</h3>
 
       <ul>
-        <li>Improve the NXD editing experience in VS Code.</li>
-        <li>Expand Language Server Protocol capabilities.</li>
-        <li>Improve editor diagnostics and language awareness.</li>
-        <li>Support NXD tooling in additional LSP-compatible editors and IDEs.</li>
-        <li>Test editor tooling across different operating systems and development environments.</li>
+        <li>Improve NXD support across existing editors.</li>
+        <li>Expand compatibility with additional LSP-capable editors.</li>
+        <li>Improve syntax highlighting and structural editing.</li>
+        <li>Verify editor integrations across Linux, Windows, and macOS.</li>
+        <li>Improve installation and distribution workflows.</li>
       </ul>
     </section>
-
 
     <section>
       <h2>Website and Documentation</h2>
@@ -242,11 +287,22 @@
           NXD language and compiler
         </a>.
         </li>
-        <li>For editor and IDE development, visit the
-        <a href="https://github.com/GTS-AppliedTech/nxd-extension">
-          NXD extension project
-        </a>.
+
+        <li>
+          For language server development, Tree-sitter, and cross-editor
+          integration, visit the
+          <a href="https://github.com/GTS-AppliedTech/nxdlang_lsp">
+            NXD Language Server project
+          </a>.
         </li>
+
+        <li>
+          For VS Code extension development, visit the
+          <a href="https://github.com/GTS-AppliedTech/nxd-extension">
+            NXD extension project
+          </a>.
+        </li>
+        
         <li>For documentation or web development, visit the
         <a href="https://github.com/GTS-AppliedTech/nxdlang.org">
           nxdlang website project
