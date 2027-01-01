@@ -104,7 +104,7 @@ Participation in the NXD project is subject to the standards described in the [C
 
 The source code for this website is licensed under the [MIT License](LICENSE.md).
 
-Copyright © 2026 GTS Applied Technologies.
+Copyright © 2026-2027 GTS Applied Technologies.
 
 NXD and GTS Branding
 
