@@ -8,10 +8,137 @@
 
   <h1>What's New in NXD</h1>
 
-  <!-- November 2026 -->
-  <article class="whats-new" id="2026-11">
-
+  <!-- December 2026-->
+  <article class="whats-new" id="2026-12">
     <header>
+      <time datetime="2027-01-01">January 1, 2027</time>
+
+      <h2>December strengthened NXD's compiler, diagnostics, and editor compatibility</h2>
+
+      <p>
+        December was another productive month for NXD, with development 
+        focused on strengthening the compiler's semantic analysis, improving 
+        diagnostic consistency, and expanding the environments in which NXD tooling can operate.
+        Rather than introducing major new language features, much of the work concentrated on 
+        making existing functionality more reliable and preparing the project for broader adoption.
+      </p>
+    </header>
+
+    <section>
+      <h3>Compiler diagnostics and semantic validation</h3>
+
+      <p>
+        Significant work continued on NXD's Rust-based compiler.
+        Improvements included:
+      </p>
+
+      <ul>
+        <li>Refinements to lexical validation and mixed-case identifier handling.</li>
+        <li>Continued development of structured compiler diagnostics.</li>
+        <li>Improved MATCH pattern representation and classification.</li>
+        <li>Enum and union variant validation.</li>
+        <li>Pattern/type compatibility checking.</li>
+      </ul>
+
+      <p>
+        The MATCH improvements introduced <code>NXD-S3009-01</code> and <code>NXD-S3009-03</code>, with the relevant 
+        compiler tests passing.
+        Exhaustiveness validation, tracked by <code>NXD-S3009-02</code>, remains under development as a separate task.
+      </p>
+    </section>
+
+    <section>
+      <h3>Expanded editor compatibility</h3>
+
+      <p>
+        December also brought significant progress in NXD's editor ecosystem.
+        The language server was tested across several environments, including VS Code, 
+        Sublime Text, Pulsar, Helix, and Neovim.
+
+        Testing helped validate language-server capabilities such as:
+      </p>
+      <ul>
+        <li>Code completion.</li>
+        <li>Compiler-backed diagnostics.</li>
+        <li>Hover information.</li>
+        <li>Syntax highlighting through Tree-sitter integration.</li>
+      </ul>
+      <p>
+        Some editor integrations remain experimental, and compatibility varies by editor and version.
+      </p>
+      </section>
+
+      <section>
+        <h3>Experimental Lapce integration</h3>
+
+        <p>
+          December also included exploratory work integrating NXD
+          with the Lapce editor.
+
+          An experimental NXD Volt was developed, and proposals
+          were submitted to the Lapce project concerning potential
+          improvements to its extension infrastructure.
+
+          These discussions may also contribute toward resolving
+          a longstanding upstream issue.
+
+          The integration currently remains experimental and
+          requires custom configuration. No installer is
+          available while upstream guidance and integration
+          requirements remain unresolved.
+        </p>
+      </section>
+
+      <section>
+        <h3>Cross-platform language-server binaries</h3>
+
+        <p>
+          December also brought improvements to the portability and
+          distribution of NXD's language server.
+
+          Alongside the existing Linux GNU and Windows GNU/MSVC builds,
+          additional Linux musl binaries were produced for x86_64,
+          i686, and AArch64 architectures.
+
+          These builds expand compatibility across different Linux
+          environments, including systems where dynamically linked
+          GNU libc binaries may not be suitable.
+        </p>
+
+        <p>
+          The x86_64 and i686 musl builds received runtime testing,
+          while AArch64 runtime verification remains outstanding.
+
+          The VS Code extension was also updated to bundle the new
+          Linux musl binaries.
+        </p>
+      </section>
+
+      <section>
+        <h3>Community contributions</h3>
+        <p>
+          December included continued work on making NXD more accessible to outside contributors.
+          Development issues were organized into focused, manageable tasks, and the compiler received a community 
+          contribution implementing the unused-import warning NXD-W2004.
+          These efforts are part of establishing a sustainable, contributor-friendly development process.
+        </p>
+      </section>
+
+      <section>
+        <h3>What's next?</h3>
+        <p>
+          Development will continue concentrating on compiler correctness, semantic validation, and diagnostic consistency.
+          Immediate priorities include completing MATCH exhaustiveness validation, refining remaining language semantics, and 
+          expanding editor compatibility testing.
+          NXD remains an experimental language under active development, with the long-term goal of providing a stable, standalone 
+          language and compiler ecosystem.
+        </p>
+      </section>
+  </article>
+
+  <!--Novenber 2026-->
+  <article class="whats-new" id="2026-11">
+      <header>
       <time datetime="2026-12-03">December 3, 2026</time>
 
       <h2>November focused on the NXD developer experience</h2>
@@ -312,7 +439,7 @@
   .whats-new h1,
   .whats-new h2,
   .whats-new h3 {
-    color: #f5f7fb;
+    color: #62a6f3;
   }
 
   .whats-new-page > h1 {
@@ -320,7 +447,7 @@
     margin: 0 auto 1.5rem;
     font-size: clamp(2.5rem, 5vw, 3.5rem);
     line-height: 1;
-    color: #f5f7fb;
+    color: #62a6f3;
   }
 
   .whats-new h2 {
